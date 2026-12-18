@@ -21,4 +21,4 @@ On first run, `config-sample.json` becomes your `config.json`. When you update t
 
 Don't want one? Delete its folder from `extensions/`. Each extension's settings live under its own section in `config.json`. `/flag` needs `chatinteraction` to read guesses, so keep it if you use `economy`.
 
-Official VIBES Discord: https://discord.gg/auygjA53tM
+Official VIBES Discord: https://discord.gg/B53RyDzF7p
